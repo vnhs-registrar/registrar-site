@@ -271,3 +271,20 @@ nav li a.on{color:var(--navy)}nav li a.on:after{transform:scaleX(1)}
 @media(max-width:700px){.foot .fgrid{grid-template-columns:1fr;gap:20px;padding:28px 16px 18px}.foot>div.copy{padding:14px 16px}.hero-in{padding:30px 18px 78px}.sec{padding:34px 16px 10px}.docs,.sec-note{padding-left:16px;padding-right:16px}.pagebar>div{padding:24px 16px 56px}}
 .doc{display:flex;flex-direction:column}
 .doc p{flex:1}
+
+/* ===== Calmer motion: gentle fades and colour changes, no bouncing or floating ===== */
+@keyframes up{from{opacity:0}}
+@keyframes viewIn{from{opacity:0}}
+.view{animation-duration:.3s}
+.hero:before,.hero:after{animation:none}
+.hero-in>*{animation:up .4s ease both}.hero-in>div{animation-delay:0s}
+.js .rv{transform:translateY(8px);transition:opacity .4s ease,transform .4s ease}
+.step:hover,.doc:hover,.opt:hover,.fq:hover,.btn:hover,.cbtn:hover,.stepper button:hover{transform:none}
+.fq:hover i,.fq:hover b,.x:hover{transform:none}
+.step:hover,.doc:hover{box-shadow:0 12px 28px rgba(12,42,107,.13)}
+.btn:hover{box-shadow:0 4px 12px rgba(27,95,193,.25)}
+.cbtn.gold:hover{box-shadow:0 8px 22px rgba(253,185,19,.4)}
+.btn,.cbtn,.doc,.step,.opt,.fq{transition:background .2s,box-shadow .2s,border-color .2s,color .2s}
+.dlg{transform:translateY(8px);transition:transform .2s ease}
+.ov{transition:opacity .2s,visibility .2s}
+.ov.open .dlg{transform:none}

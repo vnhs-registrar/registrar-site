@@ -15,7 +15,7 @@ function renderTrack(j) {
   $('#tres').innerHTML = `<div class="tl">${steps.map((x, k) => `<div><i>${k + 1}</i>${x}</div>`).join('')}</div>${msg}` +
     `<div class="tinfo"><div><small>Request</small><b>${esc(j.type || '-')}</b></div><div><small>Status</small><b>${esc(st)}</b></div>
     <div><small>Last updated</small><b>${esc(j.updated || '-')}</b></div>${j.note ? `<div><small>Note from the registrar</small><b>${esc(j.note)}</b></div>` : ''}</div>`;
-  $$('#tres .tl div').forEach((el, k) => { if (k <= idx) setTimeout(() => { el.classList.add('on'); if (k == idx) el.classList.add(hold ? 'warn' : 'now'); }, 250 * k + 150); });
+  $$('#tres .tl div').forEach((el, k) => { if (k <= idx) setTimeout(() => { el.classList.add('on'); if (k == idx) el.classList.add(hold ? 'warn' : 'now'); }, 110 * k + 60); });
 }
 $('#trk').addEventListener('submit', async e => {
   e.preventDefault();
